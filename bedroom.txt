@@ -1,0 +1,98 @@
+                                                _     _
+                                               ( \---/ )
+                                                ) . . (
+__________________________________________,--._(___Y___)_,--.___________________________________________
+│                                                                                                      │
+│      _______                                                                                         │
+│     /  12   \                                                                                        │
+│    |    |    |                                                                                       │
+│    |9   |   3|                                       ________________________________________        │
+│    |     \   |                                       │                                      │        │
+│    |         |                                       │         _,--',   _._.--._____        │        │
+│     \___6___/                                        │  .--.--';_'-.', ";_      _.,-'       │        │
+│                                                      │       .'--'.  _.'    {`'-;_ .-.>.'   │        │
+│                                                      │             '-:_      )  / `' '=.    │        │
+│                                                      │               ) >     {_/,     /~)   │        │
+│                                                      │               |/               `^ .' │        │
+│                                                      │______________________________________│        │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│------------------------------------------------------------------------------------------------------│
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│______________________________________________________________________________________________________│
+<items>
+bed.txt
+4
+28
+Il y a une friandise pour chat sous l'oreiller. C'est étrange... Pourquoi vous l'avez mit là?
+-1
+False
+rien
+Il n'y a plus rien sous l'oreiller... Parcontre, votre lit sent la nourriture pour chat maintenant.
+friandise pour chat
+<item>
+desk.txt
+83
+20
+Il faut un mot de passe à 4 chiffres pour ouvrir le tiroir du bureau.
+-1
+False
+4752
+Une clé rouge se trouve dans le tirroir, vous la prenez.
+clé rouge
+<item>
+door.txt
+26
+13
+Cette porte est fermée, la serrure est rouge. Pourquoi votre mère vous a enfermé?
+2
+False
+clé rouge
+Vous ouvrez la porte, vous pouvez donc accéder au salon.
+rien
+<item>
+door.txt
+6
+13
+Cette porte est fermée, la serrure est ancienne. Pourquoi votre mère vous a enfermé?
+1
+False
+clé ancienne
+Vous ouvrez la porte, vous pouvez donc accéder à la salle de bain.
+rien
+<item>
+trash.txt
+90
+33
+La poubelle est vide, à l'exception d'une enveloppe au nom du docteur psychologue Jean_Baptiste... Ah oui il y a une clé ancienne aussi.
+-1
+False
+rien
+La poubelle est vraiment vide cette fois...
+clé ancienne
+<item>
+cat.txt
+42
+32
+"miaou"
+-1
+False
+friandise pour chat
+"Miaou miaou miaou!" Ce chat à l'air heureux que vous lui donniez à manger. Il se met à ronronner bruyamment...
+rien

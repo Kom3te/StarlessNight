@@ -1,0 +1,78 @@
+                                                _     _ 
+                                               ( \---/ )
+                                                ) . . (
+__________________________________________,--._(___Y___)_,--.___________________________________________
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                             _    __    _                             │
+│                                                            /_\  /  \  /_\                            │
+│                                                            =|= | // | =|=                            │
+│                                                             !   \__/   !                             │
+│                                                                                                      │
+│                                                     ___                                              │
+│                                                  :=|   |=:                                           │
+│                                                    |   |                                             │
+│                                                    |xXx|                                             │
+│                                                    """""                                             │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│------------------------------------------------------------------------------------------------------│
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│______________________________________________________________________________________________________│
+<items>
+bath.txt
+70
+30
+La baignoire est vide. Vous aimeriez bien prendre un bain.
+1
+False
+rien
+La chaleur du bain vous a toujours rassuré.
+gel douche
+<item>
+sink.txt
+63
+17
+Le robinet fuit. Vous avez l'air tellement fatiguée...
+1
+False
+rien
+En gros, vous avez une sale tête.
+rien
+<item>
+toilet.txt
+5
+18
+Vous déroulez le papier toilette, il y a un code écrit sur les feuilles qui se déroulent: 4752
+1
+False
+rien
+Peut-être que maintenant on pourra utiliser ce papier toilette pour son usage principal.
+4752
+<item>
+arrow.txt
+15
+35
+Vous retournez dans la chambre.
+0
+False
+rien
+rien
+rien

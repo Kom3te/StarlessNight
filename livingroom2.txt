@@ -1,0 +1,118 @@
+                                                _     _
+                                               ( \---/ )
+                                                ) . . (
+__________________________________________,--._(___Y___)_,--.___________________________________________
+│                                                                                                      │
+│                                                                                                      │ 
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │  
+│                                                 ________________________                             │
+│                                                |  ________    ________  |                            │
+│                                                | |        |  |        | |                            │
+│                                                | |        |  |        | |                            │
+│                                                | |________|  |________| |                            │
+│                                                |  ________    ________  |                            │
+│                                                | |        |  |        | |                            │
+│                                                | |        |  |        | |                            │
+│                                                | |________|  |________| |                            │
+│                                                |________________________|                            │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│------------------------------------------------------------------------------------------------------│
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│                                                                                                      │
+│______________________________________________________________________________________________________│
+<items>
+buffet.txt
+52
+21
+Vous ouvrez les tirroirs du buffet, il n'y a rien à part de la paperasse encore moins comprehensible maintenant.
+2
+False
+rien
+rien
+paperasse sans interêt
+<item>
+television.txt
+9
+29
+La télé cathodique ne marche plus du tout.
+2
+False
+rien
+rien
+rien
+<item>
+sofa.txt
+7
+20
+Le canapé est confortable mais votre mère l'a complétement taché de vin... Vous comprenez maintenant que ce serait difficile de ne pas le faire aussi.
+2
+False
+rien
+rien
+rien
+<item>
+table.txt
+75
+28
+Il y a 2 pintes vides. On dirait que la boisson a eu de l'effet sur vous...
+2
+False
+rien
+rien
+clé bleue
+<item>
+lamp.txt
+31
+16
+L'ampoule de la lampe du salon vascille. Peut-être qu'elle va exploser? Vous la prenez pour éviter les risques.
+2
+False
+rien
+Plus d'ampoule, plus d'explosion...
+ampoule
+<item>
+arrow.txt
+29
+35
+Vous retournez dans la chambre.
+0
+False
+rien
+rien
+rien
+<item>
+door.txt
+85
+13
+la porte est fermée. La serrure est bleue.
+3
+False
+clé bleue
+La porte s'ouvre, vous entrez dans une étrange pièce.
+rien
+<item>
+text.txt
+36
+30
+rien
+-1
+False
+rien
+rien
+rien
